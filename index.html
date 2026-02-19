@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>פולירון – מזרנים לשינה מושלמת</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; background: #F5EFE6; color: #3D2B1F; direction: rtl; }
+.hero { min-height: 100vh; background: #1A1410; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2rem; }
+.brand-tag { font-size: 0.85rem; letter-spacing: 4px; color: #C8965A; text-transform: uppercase; margin-bottom: 1.5rem; }
+.hero h1 { font-size: 4rem; font-weight: 900; color: #ffffff; line-height: 1.1; margin-bottom: 0.5rem; }
+.hero h1 span { color: #C8965A; display: block; font-style: italic; }
+.hero-sub { font-size: 1.1rem; color: rgba(255,255,255,0.6); line-height: 1.8; max-width: 480px; margin: 1.5rem auto 2.5rem; }
+.btn-gold { display: inline-block; padding: 1rem 2.5rem; background: #C8965A; color: #1A1410; font-size: 1rem; font-weight: 700; text-decoration: none; border-radius: 4px; border: none; cursor: pointer; }
+.btn-gold:hover { background: #E8B87A; }
+.features { padding: 5rem 2rem; max-width: 1100px; margin: 0 auto; }
+.section-tag { font-size: 0.75rem; letter-spacing: 4px; color: #C8965A; text-transform: uppercase; text-align: center; margin-bottom: 0.75rem; }
+.section-title { font-size: 2.5rem; text-align: center; margin-bottom: 3rem; color: #1A1410; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.card { background: #ffffff; border-radius: 8px; padding: 2rem; border-bottom: 3px solid #C8965A; box-shadow: 0 4px 20px rgba(0,0,0,0.07); }
+.card-icon { font-size: 2rem; margin-bottom: 1rem; }
+.card h3 { font-size: 1.2rem; margin-bottom: 0.75rem; color: #1A1410; }
+.card p { font-size: 0.95rem; color: #8B6A52; line-height: 1.7; }
+.divider { text-align: center; color: #C8965A; font-size: 1.5rem; letter-spacing: 12px; opacity: 0.4; padding: 1rem; }
+.contact { background: #1A1410; padding: 5rem 2rem; }
+.contact-inner { max-width: 600px; margin: 0 auto; }
+.contact .section-tag { color: #E8B87A; }
+.contact .section-title { color: #ffffff; }
+.contact-desc { text-align: center; color: rgba(255,255,255,0.55); font-size: 1rem; line-height: 1.7; margin-bottom: 2.5rem; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.form-group { margin-bottom: 1.1rem; }
+label { display: block; font-size: 0.78rem; letter-spacing: 2px; color: rgba(255,255,255,0.45); text-transform: uppercase; margin-bottom: 0.4rem; }
+input, select, textarea { width: 100%; padding: 0.85rem 1rem; background: rgba(255,255,255,0.07); border: 1px solid rgba(200,150,90,0.3); border-radius: 4px; color: #ffffff; font-family: Arial, sans-serif; font-size: 1rem; outline: none; direction: rtl; }
+input:focus, select:focus, textarea:focus { border-color: #C8965A; background: rgba(200,150,90,0.1); }
+input::placeholder, textarea::placeholder { color: rgba(255,255,255,0.25); }
+select option { background: #1A1410; color: #fff; }
+textarea { min-height: 110px; resize: vertical; }
+.submit-btn { width: 100%; padding: 1rem; margin-top: 0.5rem; background: #C8965A; border: none; border-radius: 4px; color: #1A1410; font-size: 1.05rem; font-weight: 700; cursor: pointer; }
+.submit-btn:hover { background: #E8B87A; }
+.privacy-note { text-align: center; margin-top: 0.75rem; font-size: 0.8rem; color: rgba(255,255,255,0.25); }
+.success-msg { display: none; text-align: center; padding: 3rem 2rem; background: rgba(200,150,90,0.1); border: 1px solid rgba(200,150,90,0.3); border-radius: 8px; color: #ffffff; }
+.success-msg .check { font-size: 3rem; margin-bottom: 1rem; }
+.success-msg h3 { font-size: 1.8rem; color: #C8965A; margin-bottom: 0.75rem; }
+.success-msg p { color: rgba(255,255,255,0.6); line-height: 1.7; }
+footer { background: #0F0C09; padding: 1.5rem; text-align: center; color: rgba(255,255,255,0.25); font-size: 0.85rem; }
+footer strong { color: #C8965A; }
+@media (max-width: 768px) { .grid { grid-template-columns: 1fr; } .hero h1 { font-size: 2.5rem; } .form-row { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <p class="brand-tag">פולירון &middot; מזרנים פרימיום</p>
+  <h1>שינה היא <span>אמנות.</span></h1>
+  <p class="hero-sub">מזרנים מהנדסים לגוף שלך, לשינה עמוקה ומרעננת שמשנה את חייך.</p>
+  <a href="#contact" class="btn-gold">קבל/י הצעת מחיר עכשיו</a>
+</section>
+
+<section class="features">
+  <p class="section-tag">מדוע פולירון</p>
+  <h2 class="section-title">הטכנולוגיה שמאחורי השינה</h2>
+  <div class="grid">
+    <div class="card"><div class="card-icon">🌿</div><h3>חומרים טבעיים</h3><p>כל מזרן מיוצר מחומרי גלם טבעיים ואיכותיים שנבחרו בקפידה לתמיכה מושלמת ונשימתיות אופטימלית.</p></div>
+    <div class="card"><div class="card-icon">🔬</div><h3>הנדסת גוף מתקדמת</h3><p>מבנה שכבות ייחודי שמסתגל לצורת הגוף שלך ומחלק את הלחץ באופן שווה לאורך כל הלילה.</p></div>
+    <div class="card"><div class="card-icon">❄️</div><h3>ויסות טמפרטורה</h3><p>טכנולוגיית מיקרו-אוורור שמשמרת טמפרטורת שינה אידיאלית – לא חם ולא קר, בדיוק נכון.</p></div>
+    <div class="card"><div class="card-icon">🛡️</div><h3>אחריות 10 שנים</h3><p>אנחנו בטוחים באיכות שלנו. כל מזרן פולירון מגיע עם אחריות מלאה לעשור שלם.</p></div>
+    <div class="card"><div class="card-icon">🚚</div><h3>משלוח חינם</h3><p>הגעה עד הבית, מרחבי הארץ, ללא עלות נוספת. אנחנו דואגים לכל הלוגיסטיקה.</p></div>
+    <div class="card"><div class="card-icon">⭐</div><h3>100 לילות ניסיון</h3><p>תנסו בבית, לישנו עליו, ואם לא מרוצים – נחזיר את הכסף. ללא שאלות.</p></div>
+  </div>
+</section>
+
+<div class="divider">· · · · ·</div>
+
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <p class="section-tag">צור קשר</p>
+    <h2 class="section-title">מוכן/ת לישון טוב יותר?</h2>
+    <p class="contact-desc">השאר/י פרטים ונציג/ת פולירון יחזור/תחזור אליך תוך 24 שעות עם ייעוץ אישי והצעת מחיר מותאמת.</p>
+    <form id="contactForm">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="firstName">שם פרטי</label>
+          <input type="text" id="firstName" placeholder="ישראל" required>
+        </div>
+        <div class="form-group">
+          <label for="lastName">שם משפחה</label>
+          <input type="text" id="lastName" placeholder="ישראלי" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="phone">טלפון</label>
+        <input type="tel" id="phone" placeholder="050-000-0000" required>
+      </div>
+      <div class="form-group">
+        <label for="email">דואר אלקטרוני</label>
+        <input type="email" id="email" placeholder="you@example.com">
+      </div>
+      <div class="form-group">
+        <label for="mattressType">סוג מזרן</label>
+        <select id="mattressType">
+          <option value="">בחר/י סוג מזרן</option>
+          <option value="single">יחיד (80x190)</option>
+          <option value="double">זוגי (140x190)</option>
+          <option value="queen">קווין (160x200)</option>
+          <option value="king">קינג (180x200)</option>
+          <option value="custom">מידה מיוחדת</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="budget">תקציב משוער</label>
+        <select id="budget">
+          <option value="">בחר/י טווח תקציב</option>
+          <option value="low">עד 2,000 ש"ח</option>
+          <option value="mid">2,000 - 5,000 ש"ח</option>
+          <option value="high">5,000 - 10,000 ש"ח</option>
+          <option value="premium">מעל 10,000 ש"ח</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="message">הערות (אופציונלי)</label>
+        <textarea id="message" placeholder="ספר/י לנו על צרכי השינה שלך..."></textarea>
+      </div>
+      <button type="submit" class="submit-btn">שלח/י פרטים וקבל/י הצעה</button>
+      <p class="privacy-note">🔒 הפרטים שלך מאובטחים ולא יועברו לגורם שלישי</p>
+    </form>
+    <div class="success-msg" id="successMsg">
+      <div class="check">✨</div>
+      <h3>תודה רבה!</h3>
+      <p>קיבלנו את פרטייך ונציג/ת פולירון יצור/תיצור איתך קשר בהקדם.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p><strong>פולירון</strong> &middot; מזרנים איכותיים &middot; כל הזכויות שמורות &copy; 2025</p>
+</footer>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  var btn = this.querySelector('.submit-btn');
+  btn.textContent = 'שולח...';
+  btn.style.opacity = '0.7';
+  var form = this;
+  setTimeout(function() {
+    form.style.display = 'none';
+    document.getElementById('successMsg').style.display = 'block';
+  }, 1000);
+});
+document.querySelector('.btn-gold').addEventListener('click', function(e) {
+  e.preventDefault();
+  document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+});
+</script>
+</body>
+</html>
